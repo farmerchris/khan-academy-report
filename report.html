@@ -266,6 +266,8 @@
   #daily .d.miss::after { content:""; position:absolute; right:-3px; top:-3px;
                    width:8px; height:8px; border-radius:50%;
                    background:var(--critical); border:1.5px solid var(--surface); }
+  /* Time on Khan, nothing finished: a ring in the ramp's mid step. */
+  #daily .d.act { border:2px solid var(--h2); }
   #daily a.d { cursor:pointer; }
   #daily a.d:hover, #daily a.d:focus-visible { outline:2px solid var(--ink);
                                                 outline-offset:1px; }
@@ -307,6 +309,15 @@
                         color:var(--muted); }
   #daily details.due summary .n { text-transform:none; letter-spacing:0;
                                   font-weight:400; }
+  #daily .sec > b .n { text-transform:none; letter-spacing:0; font-weight:400; }
+  #daily .cname .mins { font-weight:400; color:var(--muted); }
+  #daily .lvl { font-size:12px; color:var(--ink-2); white-space:nowrap; width:132px;
+                flex:none; }
+  #daily .lvl.up { font-weight:600; color:var(--ink); }
+  #daily .pn { font-size:12px; color:var(--muted); }
+  #daily .pn.open { color:var(--critical); font-weight:600; }
+  #daily .pn.done, #daily .pn.later { color:var(--ink-2); }
+  #daily .nosk { font-size:12.5px; color:var(--muted); padding:2px 0; }
   #daily .note { margin-top:24px; color:var(--muted); font-size:12px; }
 
   #dtt { position:fixed; z-index:100; pointer-events:none; opacity:0;
@@ -326,7 +337,7 @@
 <body>
 <div class="wrap">
   <h1>Khan Academy report</h1>
-  <p class="sub">Generated Wed Dec 16, 2026 <span id="generated-time">4:15 PM</span> &middot; current courses only</p>
+  <p class="sub">Generated Wed Dec 16, 2026 <span id="generated-time">4:17 PM</span> &middot; current courses only</p>
 
   <div class="tabs" role="tablist">
     <button role="tab" id="t-coverage" aria-controls="coverage" aria-selected="true">Coverage</button>
@@ -6850,7 +6861,7 @@ Thermal energy
   <h2 class="who">Scarlett <span class="sub2">7th Grade</span></h2>
   <p class="recent">
     Last 14 days: <b>61</b> items finished
-    on <b>9</b> days &middot; <b>4</b> missed &middot; last finished something Wednesday, December 16
+    on <b>9</b> days &middot; <b>332 min</b> on Khan &middot; <b>4</b> missed &middot; last finished something Wednesday, December 16
   </p>
 
   <div class="cal">
@@ -6883,15 +6894,15 @@ Thermal energy
           
           
           <a class="d" href="#scarlett-2026-10-08"
-             data-day="Thu Oct 8" data-n="0" data-due="0" data-missed="0"
+             data-day="Thu Oct 8" data-n="0" data-due="0" data-missed="0" data-min=""
              aria-label="Thu Oct 8: 0 finished"></a>
           
         
           
           
           <a class="d h4" href="#scarlett-2026-10-09"
-             data-day="Fri Oct 9" data-n="19" data-due="33" data-missed="0"
-             aria-label="Fri Oct 9: 19 finished"></a>
+             data-day="Fri Oct 9" data-n="19" data-due="33" data-missed="0" data-min="35 min"
+             aria-label="Fri Oct 9: 35 min, 19 finished"></a>
           
         
           
@@ -6915,21 +6926,21 @@ Thermal energy
           
           
           <a class="d h1" href="#scarlett-2026-10-13"
-             data-day="Tue Oct 13" data-n="1" data-due="0" data-missed="0"
-             aria-label="Tue Oct 13: 1 finished"></a>
+             data-day="Tue Oct 13" data-n="1" data-due="0" data-missed="0" data-min="13 min"
+             aria-label="Tue Oct 13: 13 min, 1 finished"></a>
           
         
           
           
           <a class="d h4" href="#scarlett-2026-10-14"
-             data-day="Wed Oct 14" data-n="18" data-due="0" data-missed="0"
-             aria-label="Wed Oct 14: 18 finished"></a>
+             data-day="Wed Oct 14" data-n="18" data-due="0" data-missed="0" data-min="84 min"
+             aria-label="Wed Oct 14: 84 min, 18 finished"></a>
           
         
           
           
           <a class="d" href="#scarlett-2026-10-15"
-             data-day="Thu Oct 15" data-n="0" data-due="25" data-missed="0"
+             data-day="Thu Oct 15" data-n="0" data-due="25" data-missed="0" data-min=""
              aria-label="Thu Oct 15: 0 finished"></a>
           
         
@@ -6949,22 +6960,22 @@ Thermal energy
           
           
           <a class="d" href="#scarlett-2026-10-18"
-             data-day="Sun Oct 18" data-n="0" data-due="0" data-missed="0"
+             data-day="Sun Oct 18" data-n="0" data-due="0" data-missed="0" data-min=""
              aria-label="Sun Oct 18: 0 finished"></a>
           
         
           
           
           <a class="d" href="#scarlett-2026-10-19"
-             data-day="Mon Oct 19" data-n="0" data-due="49" data-missed="0"
+             data-day="Mon Oct 19" data-n="0" data-due="49" data-missed="0" data-min=""
              aria-label="Mon Oct 19: 0 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-10-20"
-             data-day="Tue Oct 20" data-n="1" data-due="0" data-missed="0"
-             aria-label="Tue Oct 20: 1 finished"></a>
+             data-day="Tue Oct 20" data-n="1" data-due="0" data-missed="0" data-min="2 min"
+             aria-label="Tue Oct 20: 2 min, 1 finished"></a>
           
         
           
@@ -6975,15 +6986,15 @@ Thermal energy
           
           
           <a class="d" href="#scarlett-2026-10-22"
-             data-day="Thu Oct 22" data-n="0" data-due="51" data-missed="0"
+             data-day="Thu Oct 22" data-n="0" data-due="51" data-missed="0" data-min=""
              aria-label="Thu Oct 22: 0 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-10-23"
-             data-day="Fri Oct 23" data-n="2" data-due="0" data-missed="0"
-             aria-label="Fri Oct 23: 2 finished"></a>
+             data-day="Fri Oct 23" data-n="2" data-due="0" data-missed="0" data-min="18 min"
+             aria-label="Fri Oct 23: 18 min, 2 finished"></a>
           
         
           
@@ -7016,14 +7027,16 @@ Thermal energy
         
           
           
-          <span class="d" data-day="Thu Oct 29" data-n="0" data-due="0" data-missed="0"></span>
+          <a class="d act" href="#scarlett-2026-10-29"
+             data-day="Thu Oct 29" data-n="0" data-due="0" data-missed="0" data-min="44 min"
+             aria-label="Thu Oct 29: 44 min, 0 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-10-30"
-             data-day="Fri Oct 30" data-n="1" data-due="0" data-missed="0"
-             aria-label="Fri Oct 30: 1 finished"></a>
+             data-day="Fri Oct 30" data-n="1" data-due="0" data-missed="0" data-min="34 min"
+             aria-label="Fri Oct 30: 34 min, 1 finished"></a>
           
         
           
@@ -7052,8 +7065,8 @@ Thermal energy
           
           
           <a class="d h3" href="#scarlett-2026-11-04"
-             data-day="Wed Nov 4" data-n="6" data-due="0" data-missed="0"
-             aria-label="Wed Nov 4: 6 finished"></a>
+             data-day="Wed Nov 4" data-n="6" data-due="0" data-missed="0" data-min="31 min"
+             aria-label="Wed Nov 4: 31 min, 6 finished"></a>
           
         
           
@@ -7064,8 +7077,8 @@ Thermal energy
           
           
           <a class="d h2" href="#scarlett-2026-11-06"
-             data-day="Fri Nov 6" data-n="5" data-due="0" data-missed="0"
-             aria-label="Fri Nov 6: 5 finished"></a>
+             data-day="Fri Nov 6" data-n="5" data-due="0" data-missed="0" data-min="20 min"
+             aria-label="Fri Nov 6: 20 min, 5 finished"></a>
           
         
           
@@ -7089,36 +7102,36 @@ Thermal energy
           
           
           <a class="d h4" href="#scarlett-2026-11-10"
-             data-day="Tue Nov 10" data-n="26" data-due="0" data-missed="0"
-             aria-label="Tue Nov 10: 26 finished"></a>
+             data-day="Tue Nov 10" data-n="26" data-due="0" data-missed="0" data-min="174 min"
+             aria-label="Tue Nov 10: 174 min, 26 finished"></a>
           
         
           
           
           <a class="d h3" href="#scarlett-2026-11-11"
-             data-day="Wed Nov 11" data-n="8" data-due="0" data-missed="0"
-             aria-label="Wed Nov 11: 8 finished"></a>
+             data-day="Wed Nov 11" data-n="8" data-due="0" data-missed="0" data-min="28 min"
+             aria-label="Wed Nov 11: 28 min, 8 finished"></a>
           
         
           
           
           <a class="d h2" href="#scarlett-2026-11-12"
-             data-day="Thu Nov 12" data-n="3" data-due="0" data-missed="0"
-             aria-label="Thu Nov 12: 3 finished"></a>
+             data-day="Thu Nov 12" data-n="3" data-due="0" data-missed="0" data-min="18 min"
+             aria-label="Thu Nov 12: 18 min, 3 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-11-13"
-             data-day="Fri Nov 13" data-n="2" data-due="0" data-missed="0"
-             aria-label="Fri Nov 13: 2 finished"></a>
+             data-day="Fri Nov 13" data-n="2" data-due="0" data-missed="0" data-min="4 min"
+             aria-label="Fri Nov 13: 4 min, 2 finished"></a>
           
         
           
           
           <a class="d h3" href="#scarlett-2026-11-14"
-             data-day="Sat Nov 14" data-n="10" data-due="0" data-missed="0"
-             aria-label="Sat Nov 14: 10 finished"></a>
+             data-day="Sat Nov 14" data-n="10" data-due="0" data-missed="0" data-min="30 min"
+             aria-label="Sat Nov 14: 30 min, 10 finished"></a>
           
         
       
@@ -7127,50 +7140,50 @@ Thermal energy
           
           
           <a class="d h1" href="#scarlett-2026-11-15"
-             data-day="Sun Nov 15" data-n="1" data-due="0" data-missed="0"
-             aria-label="Sun Nov 15: 1 finished"></a>
+             data-day="Sun Nov 15" data-n="1" data-due="0" data-missed="0" data-min="25 min"
+             aria-label="Sun Nov 15: 25 min, 1 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-11-16"
-             data-day="Mon Nov 16" data-n="1" data-due="0" data-missed="0"
-             aria-label="Mon Nov 16: 1 finished"></a>
+             data-day="Mon Nov 16" data-n="1" data-due="0" data-missed="0" data-min="28 min"
+             aria-label="Mon Nov 16: 28 min, 1 finished"></a>
           
         
           
           
           <a class="d h3" href="#scarlett-2026-11-17"
-             data-day="Tue Nov 17" data-n="6" data-due="0" data-missed="0"
-             aria-label="Tue Nov 17: 6 finished"></a>
+             data-day="Tue Nov 17" data-n="6" data-due="0" data-missed="0" data-min="71 min"
+             aria-label="Tue Nov 17: 71 min, 6 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-11-18"
-             data-day="Wed Nov 18" data-n="1" data-due="0" data-missed="0"
-             aria-label="Wed Nov 18: 1 finished"></a>
+             data-day="Wed Nov 18" data-n="1" data-due="0" data-missed="0" data-min="31 min"
+             aria-label="Wed Nov 18: 31 min, 1 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-11-19"
-             data-day="Thu Nov 19" data-n="1" data-due="0" data-missed="0"
-             aria-label="Thu Nov 19: 1 finished"></a>
+             data-day="Thu Nov 19" data-n="1" data-due="0" data-missed="0" data-min="16 min"
+             aria-label="Thu Nov 19: 16 min, 1 finished"></a>
           
         
           
           
           <a class="d h2" href="#scarlett-2026-11-20"
-             data-day="Fri Nov 20" data-n="3" data-due="0" data-missed="0"
-             aria-label="Fri Nov 20: 3 finished"></a>
+             data-day="Fri Nov 20" data-n="3" data-due="0" data-missed="0" data-min="54 min"
+             aria-label="Fri Nov 20: 54 min, 3 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-11-21"
-             data-day="Sat Nov 21" data-n="1" data-due="0" data-missed="0"
-             aria-label="Sat Nov 21: 1 finished"></a>
+             data-day="Sat Nov 21" data-n="1" data-due="0" data-missed="0" data-min="3 min"
+             aria-label="Sat Nov 21: 3 min, 1 finished"></a>
           
         
       
@@ -7179,29 +7192,29 @@ Thermal energy
           
           
           <a class="d h1" href="#scarlett-2026-11-22"
-             data-day="Sun Nov 22" data-n="1" data-due="0" data-missed="0"
-             aria-label="Sun Nov 22: 1 finished"></a>
+             data-day="Sun Nov 22" data-n="1" data-due="0" data-missed="0" data-min="7 min"
+             aria-label="Sun Nov 22: 7 min, 1 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-11-23"
-             data-day="Mon Nov 23" data-n="2" data-due="0" data-missed="0"
-             aria-label="Mon Nov 23: 2 finished"></a>
+             data-day="Mon Nov 23" data-n="2" data-due="0" data-missed="0" data-min="23 min"
+             aria-label="Mon Nov 23: 23 min, 2 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-11-24"
-             data-day="Tue Nov 24" data-n="1" data-due="0" data-missed="0"
-             aria-label="Tue Nov 24: 1 finished"></a>
+             data-day="Tue Nov 24" data-n="1" data-due="0" data-missed="0" data-min="1 min"
+             aria-label="Tue Nov 24: 1 min, 1 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-11-25"
-             data-day="Wed Nov 25" data-n="2" data-due="0" data-missed="0"
-             aria-label="Wed Nov 25: 2 finished"></a>
+             data-day="Wed Nov 25" data-n="2" data-due="0" data-missed="0" data-min="7 min"
+             aria-label="Wed Nov 25: 7 min, 2 finished"></a>
           
         
           
@@ -7230,36 +7243,36 @@ Thermal energy
           
           
           <a class="d h3" href="#scarlett-2026-11-30"
-             data-day="Mon Nov 30" data-n="7" data-due="7" data-missed="0"
-             aria-label="Mon Nov 30: 7 finished"></a>
+             data-day="Mon Nov 30" data-n="7" data-due="7" data-missed="0" data-min="17 min"
+             aria-label="Mon Nov 30: 17 min, 7 finished"></a>
           
         
           
           
           <a class="d h2" href="#scarlett-2026-12-01"
-             data-day="Tue Dec 1" data-n="3" data-due="4" data-missed="0"
-             aria-label="Tue Dec 1: 3 finished"></a>
+             data-day="Tue Dec 1" data-n="3" data-due="4" data-missed="0" data-min="23 min"
+             aria-label="Tue Dec 1: 23 min, 3 finished"></a>
           
         
           
           
           <a class="d h2" href="#scarlett-2026-12-02"
-             data-day="Wed Dec 2" data-n="4" data-due="4" data-missed="0"
-             aria-label="Wed Dec 2: 4 finished"></a>
+             data-day="Wed Dec 2" data-n="4" data-due="4" data-missed="0" data-min="64 min"
+             aria-label="Wed Dec 2: 64 min, 4 finished"></a>
           
         
           
           
           <a class="d h3" href="#scarlett-2026-12-03"
-             data-day="Thu Dec 3" data-n="10" data-due="10" data-missed="0"
-             aria-label="Thu Dec 3: 10 finished"></a>
+             data-day="Thu Dec 3" data-n="10" data-due="10" data-missed="0" data-min="64 min"
+             aria-label="Thu Dec 3: 64 min, 10 finished"></a>
           
         
           
           
           <a class="d h3" href="#scarlett-2026-12-04"
-             data-day="Fri Dec 4" data-n="10" data-due="10" data-missed="0"
-             aria-label="Fri Dec 4: 10 finished"></a>
+             data-day="Fri Dec 4" data-n="10" data-due="10" data-missed="0" data-min="59 min"
+             aria-label="Fri Dec 4: 59 min, 10 finished"></a>
           
         
           
@@ -7273,36 +7286,36 @@ Thermal energy
           
           
           <a class="d" href="#scarlett-2026-12-06"
-             data-day="Sun Dec 6" data-n="0" data-due="0" data-missed="0"
+             data-day="Sun Dec 6" data-n="0" data-due="0" data-missed="0" data-min=""
              aria-label="Sun Dec 6: 0 finished"></a>
           
         
           
           
           <a class="d h4" href="#scarlett-2026-12-07"
-             data-day="Mon Dec 7" data-n="11" data-due="11" data-missed="0"
-             aria-label="Mon Dec 7: 11 finished"></a>
+             data-day="Mon Dec 7" data-n="11" data-due="11" data-missed="0" data-min="61 min"
+             aria-label="Mon Dec 7: 61 min, 11 finished"></a>
           
         
           
           
           <a class="d h3 miss" href="#scarlett-2026-12-08"
-             data-day="Tue Dec 8" data-n="10" data-due="12" data-missed="1"
-             aria-label="Tue Dec 8: 10 finished, 1 missed"></a>
+             data-day="Tue Dec 8" data-n="10" data-due="12" data-missed="1" data-min="37 min"
+             aria-label="Tue Dec 8: 37 min, 10 finished, 1 missed"></a>
           
         
           
           
           <a class="d h3 miss" href="#scarlett-2026-12-09"
-             data-day="Wed Dec 9" data-n="8" data-due="11" data-missed="1"
-             aria-label="Wed Dec 9: 8 finished, 1 missed"></a>
+             data-day="Wed Dec 9" data-n="8" data-due="11" data-missed="1" data-min="43 min"
+             aria-label="Wed Dec 9: 43 min, 8 finished, 1 missed"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-12-10"
-             data-day="Thu Dec 10" data-n="2" data-due="7" data-missed="0"
-             aria-label="Thu Dec 10: 2 finished"></a>
+             data-day="Thu Dec 10" data-n="2" data-due="7" data-missed="0" data-min="18 min"
+             aria-label="Thu Dec 10: 18 min, 2 finished"></a>
           
         
           
@@ -7326,22 +7339,22 @@ Thermal energy
           
           
           <a class="d h2 miss" href="#scarlett-2026-12-14"
-             data-day="Mon Dec 14" data-n="5" data-due="14" data-missed="2"
-             aria-label="Mon Dec 14: 5 finished, 2 missed"></a>
+             data-day="Mon Dec 14" data-n="5" data-due="14" data-missed="2" data-min="16 min"
+             aria-label="Mon Dec 14: 16 min, 5 finished, 2 missed"></a>
           
         
           
           
           <a class="d h2" href="#scarlett-2026-12-15"
-             data-day="Tue Dec 15" data-n="3" data-due="0" data-missed="0"
-             aria-label="Tue Dec 15: 3 finished"></a>
+             data-day="Tue Dec 15" data-n="3" data-due="0" data-missed="0" data-min="3 min"
+             aria-label="Tue Dec 15: 3 min, 3 finished"></a>
           
         
           
           
           <a class="d h1" href="#scarlett-2026-12-16"
-             data-day="Wed Dec 16" data-n="2" data-due="0" data-missed="0"
-             aria-label="Wed Dec 16: 2 finished"></a>
+             data-day="Wed Dec 16" data-n="2" data-due="0" data-missed="0" data-min="29 min"
+             aria-label="Wed Dec 16: 29 min, 2 finished"></a>
           
         
           
@@ -7366,6 +7379,7 @@ Thermal energy
         <i class="d"></i>0
         <i class="d h1"></i><i class="d h2"></i><i class="d h3"></i><i class="d h4"></i>
         10+</span>
+      <span class="ramp"><i class="d act"></i>time on Khan, nothing finished</span>
       <span class="ramp"><i class="d miss"></i>something came due and was missed</span>
     </div>
   </div>
@@ -7375,7 +7389,7 @@ Thermal energy
     <div class="dhead">
       <h3>Wednesday, December 16</h3>
       <span class="tags">
-        2 finished (2 late)
+        29 min on Khan &middot; 2 finished (2 late)
       </span>
     </div>
 
@@ -7414,6 +7428,41 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 3 skills, 2 already done before</span></b>
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 29 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:thermal-properties-of-matter/x0e04e0cb682fb793:specific-heat-capacity/e/understand-temperature" target="_blank" rel="noopener">Understand: Temperature</a>
+              <span class="pn prior">&middot; already done Dec 7</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-fl/x34aae84adbe069be:energy-and-heat/x34aae84adbe069be:thermal-energy-and-heat-transfer/e/apply-thermal-energy-and-heat-transfer" target="_blank" rel="noopener">Apply: Thermal energy and heat transfer</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-fl/x34aae84adbe069be:energy-and-heat/x34aae84adbe069be:thermal-energy-and-heat-transfer/e/understand-thermal-energy-and-heat-transfer" target="_blank" rel="noopener">Understand: Thermal energy and heat transfer</a>
+              <span class="pn prior">&middot; already done Dec 9</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -7422,7 +7471,7 @@ Thermal energy
     <div class="dhead">
       <h3>Tuesday, December 15</h3>
       <span class="tags">
-        3 finished (3 late)
+        3 min on Khan &middot; 3 finished (3 late)
       </span>
     </div>
 
@@ -7472,6 +7521,46 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 3 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 3 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:mixed-practice-pronouns-grammar-8/e/pronouns-mixed-practice-grammar-7-8" target="_blank" rel="noopener">Pronouns | Mixed practice</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:relative-pronouns-8-grammar/e/relative-pronouns-grammar-7-8" target="_blank" rel="noopener">Relative pronouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:vague-pronoun-references-8-grammar/e/vague-pronoun-references-7" target="_blank" rel="noopener">Vague pronoun references</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; <1 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -7480,7 +7569,7 @@ Thermal energy
     <div class="dhead">
       <h3>Monday, December 14</h3>
       <span class="tags">
-        5 finished (2 late) &middot; 14 due, <span class="bad">2 missed</span> &middot; 14 assigned
+        16 min on Khan &middot; 5 finished (2 late) &middot; 14 due, <span class="bad">2 missed</span> &middot; 14 assigned
       </span>
     </div>
 
@@ -7552,6 +7641,23 @@ Thermal energy
           </li>
         
         </ul>
+      
+    </div>
+    
+
+    
+    <div class="sec">
+      <b>Practice</b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 11 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 5 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
       
     </div>
     
@@ -7719,7 +7825,7 @@ Thermal energy
     <div class="dhead">
       <h3>Thursday, December 10</h3>
       <span class="tags">
-        2 finished &middot; 7 due &middot; 7 assigned
+        18 min on Khan &middot; 2 finished &middot; 7 due &middot; 7 assigned
       </span>
     </div>
 
@@ -7753,6 +7859,23 @@ Thermal energy
           </li>
         
         </ul>
+      
+    </div>
+    
+
+    
+    <div class="sec">
+      <b>Practice</b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 18 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; <1 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
       
     </div>
     
@@ -7852,7 +7975,7 @@ Thermal energy
     <div class="dhead">
       <h3>Wednesday, December 9</h3>
       <span class="tags">
-        8 finished &middot; 11 due, <span class="bad">1 missed</span>
+        43 min on Khan &middot; 8 finished &middot; 11 due, <span class="bad">1 missed</span>
       </span>
     </div>
 
@@ -7962,6 +8085,46 @@ Thermal energy
           </li>
         
         </ul>
+      
+    </div>
+    
+
+    
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 2 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 11 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:reflexive-and-intensive-pronouns-8-grammar/e/reflexive-and-intensive-pronouns-7" target="_blank" rel="noopener">Reflexive and intensive pronouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 29 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 4 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-fl/x34aae84adbe069be:energy-and-heat/x34aae84adbe069be:thermal-energy-and-heat-transfer/e/understand-thermal-energy-and-heat-transfer" target="_blank" rel="noopener">Understand: Thermal energy and heat transfer</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
       
     </div>
     
@@ -8095,7 +8258,7 @@ Thermal energy
     <div class="dhead">
       <h3>Tuesday, December 8</h3>
       <span class="tags">
-        10 finished &middot; 12 due, <span class="bad">1 missed</span> &middot; 23 assigned
+        37 min on Khan &middot; 10 finished &middot; 12 due, <span class="bad">1 missed</span> &middot; 23 assigned
       </span>
     </div>
 
@@ -8222,6 +8385,46 @@ Thermal energy
           </li>
         
         </ul>
+      
+    </div>
+    
+
+    
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 3 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 17 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:possessive-indefinite-and-demonstrative-pronouns-8-grammar/e/possessive-pronouns-grammar-7" target="_blank" rel="noopener">Possessive pronouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:possessive-indefinite-and-demonstrative-pronouns-8-grammar/e/indefinite-pronouns-grammar-7" target="_blank" rel="noopener">Indefinite pronouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:possessive-indefinite-and-demonstrative-pronouns-8-grammar/e/demonstrative-pronouns-grammar-7" target="_blank" rel="noopener">Demonstrative pronouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 20 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
       
     </div>
     
@@ -8371,7 +8574,7 @@ Thermal energy
     <div class="dhead">
       <h3>Monday, December 7</h3>
       <span class="tags">
-        11 finished &middot; 11 due
+        61 min on Khan &middot; 11 finished &middot; 11 due
       </span>
     </div>
 
@@ -8519,6 +8722,55 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 3 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 16 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:pronoun-case-person-and-number-8-grammar/e/pronoun-antecedent-agreement-grammar-7-8" target="_blank" rel="noopener">Pronoun-antecedent agreement</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 35 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-variables-expressions/cc-7th-2-step-equations-intro/e/linear_equations_2" target="_blank" rel="noopener">Two-step equations</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 11 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:thermal-properties-of-matter/x0e04e0cb682fb793:specific-heat-capacity/e/understand-temperature" target="_blank" rel="noopener">Understand: Temperature</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
     <details class="due sec">
       <summary>Due <span class="n">&middot;
         11 on time</span></summary>
@@ -8656,6 +8908,8 @@ Thermal energy
     
 
     
+
+    
     <div class="sec">
       <b>Assigned</b>
       <div class="assigned-line">
@@ -8669,7 +8923,7 @@ Thermal energy
     <div class="dhead">
       <h3>Friday, December 4</h3>
       <span class="tags">
-        10 finished &middot; 10 due &middot; 10 assigned
+        59 min on Khan &middot; 10 finished &middot; 10 due &middot; 10 assigned
       </span>
     </div>
 
@@ -8806,6 +9060,90 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 8 skills, 4 already done before</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 30 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:pronoun-case-person-and-number-8-grammar/e/grammatical-person-and-pronouns-grammar-7" target="_blank" rel="noopener">Grammatical person and pronouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:pronoun-case-person-and-number-8-grammar/e/pronoun-number-grammar-7" target="_blank" rel="noopener">Pronoun number</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 17 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/7th-grade-math-eureka-squared-aligned/x314834f71a55c568:expressions-equations-and-inequalities/x314834f71a55c568:dominoes-and-dominoes/e/model-two-step-equations" target="_blank" rel="noopener">Model two-step equations</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/7th-grade-math-eureka-squared-aligned/x314834f71a55c568:expressions-equations-and-inequalities/x314834f71a55c568:dominoes-and-dominoes/e/two-step-equation-visual" target="_blank" rel="noopener">Two-step equation visual models</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 12 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:motion/e/apply-motion" target="_blank" rel="noopener">Apply: Motion</a>
+              <span class="pn prior">&middot; already done Dec 1</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:connecting-motion-and-forces/e/apply-newton-s-first-law" target="_blank" rel="noopener">Apply: Newton's first law</a>
+              <span class="pn prior">&middot; already done Dec 3</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:connecting-motion-and-forces/e/understand-newton-s-first-law" target="_blank" rel="noopener">Understand: Newton's first law</a>
+              <span class="pn prior">&middot; already done Dec 3</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:motion/e/understand-representing-motion" target="_blank" rel="noopener">Understand: Motion</a>
+              <span class="pn prior">&middot; already done Dec 1</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
     <details class="due sec">
       <summary>Due <span class="n">&middot;
         10 on time</span></summary>
@@ -8932,7 +9270,7 @@ Thermal energy
     <div class="dhead">
       <h3>Thursday, December 3</h3>
       <span class="tags">
-        10 finished &middot; 10 due &middot; 10 assigned
+        64 min on Khan &middot; 10 finished &middot; 10 due &middot; 10 assigned
       </span>
     </div>
 
@@ -9069,6 +9407,62 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 4 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 17 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:pronouns-8-grammar/x435b1de09a877dd7:pronoun-case-person-and-number-8-grammar/e/subject-and-object-pronouns-grammar-7" target="_blank" rel="noopener">Subject and object pronouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 7 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-equations-and-inequalities/cc-6th-intro-equations/e/testing-solutions-of-equations-inequalities" target="_blank" rel="noopener">Testing solutions to equations</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 40 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:connecting-motion-and-forces/e/apply-newton-s-first-law" target="_blank" rel="noopener">Apply: Newton's first law</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:connecting-motion-and-forces/e/understand-newton-s-first-law" target="_blank" rel="noopener">Understand: Newton's first law</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
     <details class="due sec">
       <summary>Due <span class="n">&middot;
         10 on time</span></summary>
@@ -9195,7 +9589,7 @@ Thermal energy
     <div class="dhead">
       <h3>Wednesday, December 2</h3>
       <span class="tags">
-        4 finished (1 late) &middot; 4 due &middot; 4 assigned
+        64 min on Khan &middot; 4 finished (1 late) &middot; 4 due &middot; 4 assigned
       </span>
     </div>
 
@@ -9261,6 +9655,167 @@ Thermal energy
           </li>
         
         </ul>
+      
+    </div>
+    
+
+    
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 19 skills, 19 already done before</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 3 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:plural-nouns-8-grammar/e/regular-and-irregular-plural-nouns-grammar-7" target="_blank" rel="noopener">Regular and irregular plural nouns</a>
+              <span class="pn prior">&middot; already done Nov 12</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:possessive-nouns-8-grammar/e/possessive-nouns-grammar-7" target="_blank" rel="noopener">Possessive nouns</a>
+              <span class="pn prior">&middot; already done Nov 30</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:types-of-nouns-8-grammar/e/types-of-nouns-grammar-7" target="_blank" rel="noopener">Types of nouns</a>
+              <span class="pn prior">&middot; already done Nov 10</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:mixed-practice-nouns-grammar-8/e/nouns-mixed-practice-grammar-7-8" target="_blank" rel="noopener">Nouns | Mixed practice</a>
+              <span class="pn prior">&middot; already done Dec 1</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 51 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/x6b17ba59:rational-numbers-addition-and-subtraction/cc-7th-add-sub-neg-fractions/e/adding_and_subtracting_fractions" target="_blank" rel="noopener">Adding & subtracting negative fractions</a>
+              <span class="pn prior">&middot; already done Oct 13</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/multiplying_fractions" target="_blank" rel="noopener">Multiplying positive and negative fractions</a>
+              <span class="pn prior">&middot; already done Nov 17</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/x6b17ba59:rational-numbers-addition-and-subtraction/cc-7th-add-sub-rational-numbers/e/adding_and_subtracting_rational_numbers" target="_blank" rel="noopener">Adding & subtracting rational numbers</a>
+              <span class="pn prior">&middot; already done Nov 10</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/math/grade-7-math-tx/xa876d090ec748f45:number-and-operations/xa876d090ec748f45:net-worth/e/find-net-worth" target="_blank" rel="noopener">Find net worth</a>
+              <span class="pn prior">&middot; already done Nov 25</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-add-and-subtract/cc-7th-add-sub-negative-numbers-with-variables/e/integer-addition-and-subtraction-with-substitution" target="_blank" rel="noopener">Substitution with negative numbers</a>
+              <span class="pn prior">&middot; already done Nov 10</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:taxes-and-tax-forms/x647545bbd61df4a7:tax-forms/e/tax-forms-and-tax-terms" target="_blank" rel="noopener">Tax forms and tax terms</a>
+              <span class="pn prior">&middot; already done Nov 12</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/dividing-mixed-numbers" target="_blank" rel="noopener">Dividing mixed numbers with negatives</a>
+              <span class="pn prior">&middot; already done Nov 23</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Familiar, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-fractions-2/e/negative-signs-in-numerators-and-denominators" target="_blank" rel="noopener">Negative signs in fractions</a>
+              <span class="pn prior">&middot; already done Oct 14</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/math/7th-grade-math-nc-2017/x6fa2dd97ae6d2b1e:negative-numbers-addition-and-subtraction/x6fa2dd97ae6d2b1e:relationships-between-sets-of-numbers/e/relationships-sets-rational-numbers" target="_blank" rel="noopener">Visualize relationships between sets of rational numbers</a>
+              <span class="pn prior">&middot; already done Oct 9</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/dividing_fractions_2" target="_blank" rel="noopener">Dividing positive and negative fractions</a>
+              <span class="pn prior">&middot; already done Nov 23</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-word-problems/e/negative-number-word-problems-1" target="_blank" rel="noopener">Multiplying & dividing negative numbers word problems</a>
+              <span class="pn prior">&middot; already done Oct 14</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/7th-grade-math-eureka-squared-aligned/x314834f71a55c568:percent-and-applications-of-percent/x314834f71a55c568:tips-and-taxes/e/sales-tax" target="_blank" rel="noopener">Sales tax</a>
+              <span class="pn prior">&middot; already done Nov 17</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Attempted, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-properties-of-mult-div/e/properties-of-multiplication-with-negative-numbers" target="_blank" rel="noopener">Equivalent expressions with negative numbers (multiplication and division)</a>
+              <span class="pn prior">&middot; already done Nov 24</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 10 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:motion/e/apply-motion" target="_blank" rel="noopener">Apply: Motion</a>
+              <span class="pn prior">&middot; already done Dec 1</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:motion/e/understand-representing-motion" target="_blank" rel="noopener">Understand: Motion</a>
+              <span class="pn prior">&middot; already done Dec 1</span>
+            </span>
+          </li>
+        
+        </ul>
+        
       
     </div>
     
@@ -9338,7 +9893,7 @@ Thermal energy
     <div class="dhead">
       <h3>Tuesday, December 1</h3>
       <span class="tags">
-        3 finished &middot; 4 due &middot; 4 assigned
+        23 min on Khan &middot; 3 finished &middot; 4 due &middot; 4 assigned
       </span>
     </div>
 
@@ -9388,6 +9943,53 @@ Thermal energy
           </li>
         
         </ul>
+      
+    </div>
+    
+
+    
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 3 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 9 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:mixed-practice-nouns-grammar-8/e/nouns-mixed-practice-grammar-7-8" target="_blank" rel="noopener">Nouns | Mixed practice</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 3 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 11 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:motion/e/apply-motion" target="_blank" rel="noopener">Apply: Motion</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:motion/e/understand-representing-motion" target="_blank" rel="noopener">Understand: Motion</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
       
     </div>
     
@@ -9465,7 +10067,7 @@ Thermal energy
     <div class="dhead">
       <h3>Monday, November 30</h3>
       <span class="tags">
-        7 finished &middot; 7 due &middot; 7 assigned
+        17 min on Khan &middot; 7 finished &middot; 7 due &middot; 7 assigned
       </span>
     </div>
 
@@ -9564,6 +10166,60 @@ Thermal energy
           </li>
         
         </ul>
+      
+    </div>
+    
+
+    
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 4 skills, 3 already done before</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 5 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:possessive-nouns-8-grammar/e/possessive-nouns-grammar-7" target="_blank" rel="noopener">Possessive nouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 4 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/grade-7-math-tx/xa876d090ec748f45:number-and-operations/xa876d090ec748f45:net-worth/e/find-net-worth" target="_blank" rel="noopener">Find net worth</a>
+              <span class="pn prior">&middot; already done Nov 25</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:taxes-and-tax-forms/x647545bbd61df4a7:tax-forms/e/tax-forms-and-tax-terms" target="_blank" rel="noopener">Tax forms and tax terms</a>
+              <span class="pn prior">&middot; already done Nov 12</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/7th-grade-math-eureka-squared-aligned/x314834f71a55c568:percent-and-applications-of-percent/x314834f71a55c568:tips-and-taxes/e/sales-tax" target="_blank" rel="noopener">Sales tax</a>
+              <span class="pn prior">&middot; already done Nov 17</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 8 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
       
     </div>
     
@@ -9668,7 +10324,7 @@ Thermal energy
     <div class="dhead">
       <h3>Wednesday, November 25</h3>
       <span class="tags">
-        2 finished (2 late)
+        7 min on Khan &middot; 2 finished (2 late)
       </span>
     </div>
 
@@ -9707,6 +10363,69 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 7 skills, 6 already done before</span></b>
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 7 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/multiplying_fractions" target="_blank" rel="noopener">Multiplying positive and negative fractions</a>
+              <span class="pn prior">&middot; already done Nov 17</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/grade-7-math-tx/xa876d090ec748f45:number-and-operations/xa876d090ec748f45:net-worth/e/find-net-worth" target="_blank" rel="noopener">Find net worth</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/dividing-mixed-numbers" target="_blank" rel="noopener">Dividing mixed numbers with negatives</a>
+              <span class="pn prior">&middot; already done Nov 23</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Familiar, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-fractions-2/e/negative-signs-in-numerators-and-denominators" target="_blank" rel="noopener">Negative signs in fractions</a>
+              <span class="pn prior">&middot; already done Oct 14</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/dividing_fractions_2" target="_blank" rel="noopener">Dividing positive and negative fractions</a>
+              <span class="pn prior">&middot; already done Nov 23</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-word-problems/e/negative-number-word-problems-1" target="_blank" rel="noopener">Multiplying & dividing negative numbers word problems</a>
+              <span class="pn prior">&middot; already done Oct 14</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-properties-of-mult-div/e/properties-of-multiplication-with-negative-numbers" target="_blank" rel="noopener">Equivalent expressions with negative numbers (multiplication and division)</a>
+              <span class="pn prior">&middot; already done Nov 24</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -9715,7 +10434,7 @@ Thermal energy
     <div class="dhead">
       <h3>Tuesday, November 24</h3>
       <span class="tags">
-        1 finished (1 late)
+        1 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -9743,6 +10462,41 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 2 skills</span></b>
+      
+        <div class="cname">7th grade math <span class="mins">&middot; 1 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-properties-of-mult-div/e/properties-of-multiplication-with-negative-numbers" target="_blank" rel="noopener">Equivalent expressions with negative numbers (multiplication and division)</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; <1 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-properties-of-mult-div/e/properties-of-multiplication-with-negative-numbers" target="_blank" rel="noopener">Equivalent expressions with negative numbers (multiplication and division)</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -9751,7 +10505,7 @@ Thermal energy
     <div class="dhead">
       <h3>Monday, November 23</h3>
       <span class="tags">
-        2 finished (2 late)
+        23 min on Khan &middot; 2 finished (2 late)
       </span>
     </div>
 
@@ -9790,6 +10544,34 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 2 skills</span></b>
+      
+        <div class="cname">7th grade math <span class="mins">&middot; 23 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/dividing-mixed-numbers" target="_blank" rel="noopener">Dividing mixed numbers with negatives</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/dividing_fractions_2" target="_blank" rel="noopener">Dividing positive and negative fractions</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -9798,7 +10580,7 @@ Thermal energy
     <div class="dhead">
       <h3>Sunday, November 22</h3>
       <span class="tags">
-        1 finished (1 late)
+        7 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -9826,6 +10608,48 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 4 skills, 4 already done before</span></b>
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 7 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/x6b17ba59:rational-numbers-addition-and-subtraction/cc-7th-add-sub-neg-fractions/e/adding_and_subtracting_fractions" target="_blank" rel="noopener">Adding & subtracting negative fractions</a>
+              <span class="pn prior">&middot; already done Oct 13</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/x6b17ba59:rational-numbers-addition-and-subtraction/cc-7th-add-sub-rational-numbers/e/adding_and_subtracting_rational_numbers" target="_blank" rel="noopener">Adding & subtracting rational numbers</a>
+              <span class="pn prior">&middot; already done Nov 10</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Attempted, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-add-and-subtract/cc-7th-add-sub-negative-numbers-with-variables/e/integer-addition-and-subtraction-with-substitution" target="_blank" rel="noopener">Substitution with negative numbers</a>
+              <span class="pn prior">&middot; already done Nov 10</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/math/7th-grade-math-nc-2017/x6fa2dd97ae6d2b1e:negative-numbers-addition-and-subtraction/x6fa2dd97ae6d2b1e:relationships-between-sets-of-numbers/e/relationships-sets-rational-numbers" target="_blank" rel="noopener">Visualize relationships between sets of rational numbers</a>
+              <span class="pn prior">&middot; already done Oct 9</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -9834,7 +10658,7 @@ Thermal energy
     <div class="dhead">
       <h3>Saturday, November 21</h3>
       <span class="tags">
-        1 finished (1 late)
+        3 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -9862,6 +10686,18 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice</b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 3 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -9870,7 +10706,7 @@ Thermal energy
     <div class="dhead">
       <h3>Friday, November 20</h3>
       <span class="tags">
-        3 finished (3 late)
+        54 min on Khan &middot; 3 finished (3 late)
       </span>
     </div>
 
@@ -9925,6 +10761,51 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 3 skills, 3 already done before</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 10 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; <1 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 44 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Familiar, no change</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:elements-and-compounds/xe25057200abc6bd6:elements-and-atoms/e/apply-periodic-table-7th-teks" target="_blank" rel="noopener">Apply: Periodic table</a>
+              <span class="pn prior">&middot; already done Nov 15</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:atoms-elements-and-compounds/x8bc8fb44369617ed:elements-compounds-and-mixtures/e/apply-elements-and-atoms" target="_blank" rel="noopener">Apply: Elements and atoms</a>
+              <span class="pn prior">&middot; already done Nov 10</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:elements-and-compounds/xe25057200abc6bd6:compounds-and-molecules/e/apply-compounds-and-chemical-formulas-7th-teks" target="_blank" rel="noopener">Apply: compounds and chemical formulas</a>
+              <span class="pn prior">&middot; already done Nov 17</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -9933,7 +10814,7 @@ Thermal energy
     <div class="dhead">
       <h3>Thursday, November 19</h3>
       <span class="tags">
-        1 finished (1 late)
+        16 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -9961,6 +10842,41 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 3 skills, 3 already done before</span></b>
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 16 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Familiar, no change</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:elements-and-compounds/xe25057200abc6bd6:elements-and-atoms/e/apply-periodic-table-7th-teks" target="_blank" rel="noopener">Apply: Periodic table</a>
+              <span class="pn prior">&middot; already done Nov 15</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:atoms-elements-and-compounds/x8bc8fb44369617ed:elements-compounds-and-mixtures/e/apply-elements-and-atoms" target="_blank" rel="noopener">Apply: Elements and atoms</a>
+              <span class="pn prior">&middot; already done Nov 10</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:elements-and-compounds/xe25057200abc6bd6:compounds-and-molecules/e/apply-compounds-and-chemical-formulas-7th-teks" target="_blank" rel="noopener">Apply: compounds and chemical formulas</a>
+              <span class="pn prior">&middot; already done Nov 17</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -9969,7 +10885,7 @@ Thermal energy
     <div class="dhead">
       <h3>Wednesday, November 18</h3>
       <span class="tags">
-        1 finished (1 late)
+        31 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -9997,6 +10913,23 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice</b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 30 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; <1 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10005,7 +10938,7 @@ Thermal energy
     <div class="dhead">
       <h3>Tuesday, November 17</h3>
       <span class="tags">
-        6 finished (6 late)
+        71 min on Khan &middot; 6 finished (6 late)
       </span>
     </div>
 
@@ -10098,6 +11031,76 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 5 skills</span></b>
+      
+        <div class="cname">7th grade math <span class="mins">&middot; 5 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/multiplying_fractions" target="_blank" rel="noopener">Multiplying positive and negative fractions</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 12 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:key-ideas-and-details-7/x7538838f96af3430:analyzing-idea-and-story-development-7/e/idea-and-story-development-7" target="_blank" rel="noopener">Idea and story development</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 34 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-fractions/e/multiplying_fractions" target="_blank" rel="noopener">Multiplying positive and negative fractions</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/math/7th-grade-math-eureka-squared-aligned/x314834f71a55c568:percent-and-applications-of-percent/x314834f71a55c568:tips-and-taxes/e/sales-tax" target="_blank" rel="noopener">Sales tax</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 20 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:elements-and-compounds/xe25057200abc6bd6:compounds-and-molecules/e/apply-compounds-and-chemical-formulas-7th-teks" target="_blank" rel="noopener">Apply: compounds and chemical formulas</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10106,7 +11109,7 @@ Thermal energy
     <div class="dhead">
       <h3>Monday, November 16</h3>
       <span class="tags">
-        1 finished (1 late)
+        28 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -10134,6 +11137,72 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 6 skills, 6 already done before</span></b>
+      
+        <div class="cname">7th grade math <span class="mins">&middot; 2 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 5 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 21 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:changes-in-matter-and-solutions/xe25057200abc6bd6:physical-changes/e/apply-physical-properties-and-changes-tx7" target="_blank" rel="noopener">Apply: Physical properties and changes</a>
+              <span class="pn prior">&middot; already done Oct 23</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:changes-in-matter-and-solutions/xe25057200abc6bd6:solutions/e/understand-aqueous-solutions-ms" target="_blank" rel="noopener">Understand: Aqueous solutions</a>
+              <span class="pn prior">&middot; already done Nov 6</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:chemical-reactions/x8bc8fb44369617ed:physical-and-chemical-changes/e/understand-chemical-changes" target="_blank" rel="noopener">Understand: Chemical changes</a>
+              <span class="pn prior">&middot; already done Nov 4</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:changes-in-matter-and-solutions/xe25057200abc6bd6:solutions/e/apply-factors-affecting-dissolution" target="_blank" rel="noopener">Apply: Factors affecting dissolution</a>
+              <span class="pn prior">&middot; already done Nov 6</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:chemical-reactions/x8bc8fb44369617ed:physical-and-chemical-changes/e/apply-chemical-changes" target="_blank" rel="noopener">Apply: Chemical changes</a>
+              <span class="pn prior">&middot; already done Nov 4</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/ms-chemistry/xc370bc422b7f75fc:physical-properties-of-matter/xc370bc422b7f75fc:intrinsic-and-extrinsic-properties/e/understand-physical-properties-extrinsic-intrinsic" target="_blank" rel="noopener">Understand: Physical properties and changes</a>
+              <span class="pn prior">&middot; already done Oct 20</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10142,7 +11211,7 @@ Thermal energy
     <div class="dhead">
       <h3>Sunday, November 15</h3>
       <span class="tags">
-        1 finished (1 late)
+        25 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -10170,6 +11239,37 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 1 skill</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 10 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 13 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 1 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:elements-and-compounds/xe25057200abc6bd6:elements-and-atoms/e/apply-periodic-table-7th-teks" target="_blank" rel="noopener">Apply: Periodic table</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10178,7 +11278,7 @@ Thermal energy
     <div class="dhead">
       <h3>Saturday, November 14</h3>
       <span class="tags">
-        10 finished (10 late)
+        30 min on Khan &middot; 10 finished (10 late)
       </span>
     </div>
 
@@ -10310,6 +11410,23 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice</b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 2 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 27 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10318,7 +11435,7 @@ Thermal energy
     <div class="dhead">
       <h3>Friday, November 13</h3>
       <span class="tags">
-        2 finished (2 late)
+        4 min on Khan &middot; 2 finished (2 late)
       </span>
     </div>
 
@@ -10362,6 +11479,23 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice</b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 4 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; <1 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10370,7 +11504,7 @@ Thermal energy
     <div class="dhead">
       <h3>Thursday, November 12</h3>
       <span class="tags">
-        3 finished (3 late)
+        18 min on Khan &middot; 3 finished (3 late)
       </span>
     </div>
 
@@ -10425,6 +11559,41 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 2 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 11 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:plural-nouns-8-grammar/e/regular-and-irregular-plural-nouns-grammar-7" target="_blank" rel="noopener">Regular and irregular plural nouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 7 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:taxes-and-tax-forms/x647545bbd61df4a7:tax-forms/e/tax-forms-and-tax-terms" target="_blank" rel="noopener">Tax forms and tax terms</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10433,7 +11602,7 @@ Thermal energy
     <div class="dhead">
       <h3>Wednesday, November 11</h3>
       <span class="tags">
-        8 finished (8 late)
+        28 min on Khan &middot; 8 finished (8 late)
       </span>
     </div>
 
@@ -10543,6 +11712,23 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice</b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 9 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 20 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10551,7 +11737,7 @@ Thermal energy
     <div class="dhead">
       <h3>Tuesday, November 10</h3>
       <span class="tags">
-        26 finished (26 late)
+        174 min on Khan &middot; 26 finished (26 late)
       </span>
     </div>
 
@@ -10864,6 +12050,86 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 5 skills</span></b>
+      
+        <div class="cname">Grammar overview <span class="mins">&middot; 12 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">Algebra 1 (TX TEKS) <span class="mins">&middot; <1 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">8th grade science (TX TEKS) <span class="mins">&middot; 1 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:atoms-elements-and-compounds/x8bc8fb44369617ed:elements-compounds-and-mixtures/e/apply-elements-and-atoms" target="_blank" rel="noopener">Apply: Elements and atoms</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 30 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:types-of-nouns-8-grammar/e/types-of-nouns-grammar-7" target="_blank" rel="noopener">Types of nouns</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 119 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/x6b17ba59:rational-numbers-addition-and-subtraction/cc-7th-add-sub-rational-numbers/e/adding_and_subtracting_rational_numbers" target="_blank" rel="noopener">Adding & subtracting rational numbers</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-add-and-subtract/cc-7th-add-sub-negative-numbers-with-variables/e/integer-addition-and-subtraction-with-substitution" target="_blank" rel="noopener">Substitution with negative numbers</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 11 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:atoms-elements-and-compounds/x8bc8fb44369617ed:elements-compounds-and-mixtures/e/apply-elements-and-atoms" target="_blank" rel="noopener">Apply: Elements and atoms</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10872,7 +12138,7 @@ Thermal energy
     <div class="dhead">
       <h3>Friday, November 6</h3>
       <span class="tags">
-        5 finished (5 late)
+        20 min on Khan &middot; 5 finished (5 late)
       </span>
     </div>
 
@@ -10944,6 +12210,39 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 2 skills</span></b>
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 3 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 18 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:changes-in-matter-and-solutions/xe25057200abc6bd6:solutions/e/understand-aqueous-solutions-ms" target="_blank" rel="noopener">Understand: Aqueous solutions</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:changes-in-matter-and-solutions/xe25057200abc6bd6:solutions/e/apply-factors-affecting-dissolution" target="_blank" rel="noopener">Apply: Factors affecting dissolution</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -10952,7 +12251,7 @@ Thermal energy
     <div class="dhead">
       <h3>Wednesday, November 4</h3>
       <span class="tags">
-        6 finished (6 late)
+        31 min on Khan &middot; 6 finished (6 late)
       </span>
     </div>
 
@@ -11035,6 +12334,48 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 4 skills, 2 already done before</span></b>
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 31 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Attempted, no change</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:changes-in-matter-and-solutions/xe25057200abc6bd6:physical-changes/e/apply-physical-properties-and-changes-tx7" target="_blank" rel="noopener">Apply: Physical properties and changes</a>
+              <span class="pn prior">&middot; already done Oct 23</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:chemical-reactions/x8bc8fb44369617ed:physical-and-chemical-changes/e/understand-chemical-changes" target="_blank" rel="noopener">Understand: Chemical changes</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:chemical-reactions/x8bc8fb44369617ed:physical-and-chemical-changes/e/apply-chemical-changes" target="_blank" rel="noopener">Apply: Chemical changes</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Proficient, no change</span>
+            <span><a href="https://www.khanacademy.org/science/ms-chemistry/xc370bc422b7f75fc:physical-properties-of-matter/xc370bc422b7f75fc:intrinsic-and-extrinsic-properties/e/understand-physical-properties-extrinsic-intrinsic" target="_blank" rel="noopener">Understand: Physical properties and changes</a>
+              <span class="pn prior">&middot; already done Oct 20</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -11043,7 +12384,7 @@ Thermal energy
     <div class="dhead">
       <h3>Friday, October 30</h3>
       <span class="tags">
-        1 finished (1 late)
+        34 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -11071,6 +12412,54 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 1 skill, 1 already done before</span></b>
+      
+        <div class="cname">7th grade math <span class="mins">&middot; 34 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl">Familiar, no change</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/x6b17ba59:rational-numbers-addition-and-subtraction/cc-7th-add-sub-neg-fractions/e/adding_and_subtracting_fractions" target="_blank" rel="noopener">Adding & subtracting negative fractions</a>
+              <span class="pn prior">&middot; already done Oct 13</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
+
+    
+  </section>
+  
+  <section class="day" id="scarlett-2026-10-29">
+    <div class="dhead">
+      <h3>Thursday, October 29</h3>
+      <span class="tags">
+        44 min on Khan &middot; nothing finished
+      </span>
+    </div>
+
+    
+
+    
+    <div class="sec">
+      <b>Practice</b>
+      
+        <div class="cname">7th grade math <span class="mins">&middot; 44 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -11079,7 +12468,7 @@ Thermal energy
     <div class="dhead">
       <h3>Friday, October 23</h3>
       <span class="tags">
-        2 finished (2 late)
+        18 min on Khan &middot; 2 finished (2 late)
       </span>
     </div>
 
@@ -11123,6 +12512,67 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 5 skills, 3 already done before</span></b>
+      
+        <div class="cname">7th grade math <span class="mins">&middot; 6 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 3 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:key-ideas-and-details-7/x7538838f96af3430:citing-text-evidence-7/e/text-evidence-7" target="_blank" rel="noopener">Text evidence</a>
+              <span class="pn prior">&middot; already done Oct 14</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:key-ideas-and-details-7/x7538838f96af3430:making-inferences-7/e/inferences-7" target="_blank" rel="noopener">Inferences</a>
+              <span class="pn prior">&middot; already done Oct 14</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:key-ideas-and-details-7/x7538838f96af3430:determining-central-idea-and-theme-summarizing-7/e/central-idea-summary-and-theme-7" target="_blank" rel="noopener">Central idea, summary, and theme</a>
+              <span class="pn prior">&middot; already done Oct 14</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl">Attempted, no change</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:key-ideas-and-details-7/x7538838f96af3430:analyzing-idea-and-story-development-7/e/idea-and-story-development-7" target="_blank" rel="noopener">Idea and story development</a>
+              <span class="pn later">&middot; not finished that day; done Nov 17</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 9 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/science/grade-7-science-tx/xe25057200abc6bd6:changes-in-matter-and-solutions/xe25057200abc6bd6:physical-changes/e/apply-physical-properties-and-changes-tx7" target="_blank" rel="noopener">Apply: Physical properties and changes</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -11134,6 +12584,8 @@ Thermal energy
         nothing finished &middot; 51 due
       </span>
     </div>
+
+    
 
     
 
@@ -11626,7 +13078,7 @@ Thermal energy
     <div class="dhead">
       <h3>Tuesday, October 20</h3>
       <span class="tags">
-        1 finished (1 late) &middot; 42 assigned
+        2 min on Khan &middot; 1 finished (1 late) &middot; 42 assigned
       </span>
     </div>
 
@@ -11654,6 +13106,27 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 1 skill</span></b>
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 2 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/science/ms-chemistry/xc370bc422b7f75fc:physical-properties-of-matter/xc370bc422b7f75fc:intrinsic-and-extrinsic-properties/e/understand-physical-properties-extrinsic-intrinsic" target="_blank" rel="noopener">Understand: Physical properties and changes</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
     <div class="sec">
@@ -11672,6 +13145,8 @@ Thermal energy
         nothing finished &middot; 49 due &middot; 48 assigned
       </span>
     </div>
+
+    
 
     
 
@@ -12162,6 +13637,8 @@ Thermal energy
     
 
     
+
+    
     <div class="sec">
       <b>Assigned</b>
       <div class="assigned-line">
@@ -12178,6 +13655,8 @@ Thermal energy
         nothing finished &middot; 25 due
       </span>
     </div>
+
+    
 
     
 
@@ -12436,7 +13915,7 @@ Thermal energy
     <div class="dhead">
       <h3>Wednesday, October 14</h3>
       <span class="tags">
-        18 finished &middot; 25 assigned
+        84 min on Khan &middot; 18 finished &middot; 25 assigned
       </span>
     </div>
 
@@ -12661,6 +14140,67 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 5 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 41 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:key-ideas-and-details-7/x7538838f96af3430:citing-text-evidence-7/e/text-evidence-7" target="_blank" rel="noopener">Text evidence</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:key-ideas-and-details-7/x7538838f96af3430:making-inferences-7/e/inferences-7" target="_blank" rel="noopener">Inferences</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:key-ideas-and-details-7/x7538838f96af3430:determining-central-idea-and-theme-summarizing-7/e/central-idea-summary-and-theme-7" target="_blank" rel="noopener">Central idea, summary, and theme</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 23 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-fractions-2/e/negative-signs-in-numerators-and-denominators" target="_blank" rel="noopener">Negative signs in fractions</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-mult-div-neg-word-problems/e/negative-number-word-problems-1" target="_blank" rel="noopener">Multiplying & dividing negative numbers word problems</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade science (TX TEKS) <span class="mins">&middot; 20 min</span></div>
+        
+        <div class="nosk">No skill practice recorded (videos, articles or quiz/test time)</div>
+        
+      
+    </div>
+    
+
+    
 
     
     <div class="sec">
@@ -12676,7 +14216,7 @@ Thermal energy
     <div class="dhead">
       <h3>Tuesday, October 13</h3>
       <span class="tags">
-        1 finished (1 late)
+        13 min on Khan &middot; 1 finished (1 late)
       </span>
     </div>
 
@@ -12704,6 +14244,27 @@ Thermal energy
     
 
     
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 1 skill</span></b>
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 13 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Familiar</span>
+            <span><a href="https://www.khanacademy.org/math/cc-seventh-grade-math/x6b17ba59:rational-numbers-addition-and-subtraction/cc-7th-add-sub-neg-fractions/e/adding_and_subtracting_fractions" target="_blank" rel="noopener">Adding & subtracting negative fractions</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+    </div>
+    
+
+    
 
     
   </section>
@@ -12712,7 +14273,7 @@ Thermal energy
     <div class="dhead">
       <h3>Friday, October 9</h3>
       <span class="tags">
-        19 finished &middot; 33 due
+        35 min on Khan &middot; 19 finished &middot; 33 due
       </span>
     </div>
 
@@ -12938,6 +14499,55 @@ Thermal energy
           </li>
         
         </ul>
+      
+    </div>
+    
+
+    
+    <div class="sec">
+      <b>Practice <span class="n">&middot; 4 skills</span></b>
+      
+        <div class="cname">7th grade reading, grammar, and vocab <span class="mins">&middot; 17 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:word-study-8-grammar/x435b1de09a877dd7:context-clues-8-grammar/e/context-clues-grammar-7-8" target="_blank" rel="noopener">Context clues</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:word-study-8-grammar/x435b1de09a877dd7:roots-prefixes-and-suffixes-8-grammar/e/roots-prefixes-and-suffixes-grammar-7-8" target="_blank" rel="noopener">Roots, prefixes, and suffixes</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+          <li>
+            <span class="lvl up">&uarr; Mastered</span>
+            <span><a href="https://www.khanacademy.org/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:vocabulary-7th/x7538838f96af3430:7th-grade-vocabulary-words/e/vocabulary-practice-7th" target="_blank" rel="noopener">Vocabulary practice</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
+      
+        <div class="cname">7th grade math (TX TEKS) <span class="mins">&middot; 19 min</span></div>
+        
+        <ul>
+        
+          <li>
+            <span class="lvl up">&uarr; Proficient</span>
+            <span><a href="https://www.khanacademy.org/math/7th-grade-math-nc-2017/x6fa2dd97ae6d2b1e:negative-numbers-addition-and-subtraction/x6fa2dd97ae6d2b1e:relationships-between-sets-of-numbers/e/relationships-sets-rational-numbers" target="_blank" rel="noopener">Visualize relationships between sets of rational numbers</a>
+              <span class="pn done">&middot; finished this day</span>
+            </span>
+          </li>
+        
+        </ul>
+        
       
     </div>
     
@@ -13278,6 +14888,8 @@ Thermal energy
     
 
     
+
+    
     <div class="sec">
       <b>Assigned</b>
       <div class="assigned-line">
@@ -13290,10 +14902,11 @@ Thermal energy
   
 
   <p class="note">
-    Khan Academy timestamps only <em>finished</em> work. Attempts on items that
-    were never completed carry no date, so a day showing "nothing finished" may
-    still have had partial work. Due-date outcomes reflect the state as of the
-    last refresh.
+    Minutes and Practice come from Khan's parent Activity page: time is reported
+    per class, and each skill shows the level it ended the day on. Practice on a
+    skill whose assignment was already done earns no new completion; practice
+    that never finishes a set leaves the assignment open. Due-date outcomes and
+    the notes beside each skill reflect the state as of the last refresh.
   </p>
   </div>
 </div>
@@ -13517,7 +15130,9 @@ Thermal energy
     let cur = null;
     function show(el) {
       const d = el.dataset;
-      let h = '<div>' + d.day + '</div><div class="m">' + d.n + ' finished';
+      let h = '<div>' + d.day + '</div><div class="m">';
+      if (d.min) h += d.min + ' on Khan &middot; ';
+      h += d.n + ' finished';
       if (+d.due) h += ' &middot; ' + d.due + ' due';
       h += '</div>';
       if (+d.missed) h += '<div class="bad">' + d.missed + ' missed</div>';
